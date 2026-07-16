@@ -1,0 +1,9 @@
+venv/
+files/venv_fresh/
+__pycache__/
+*.pth
+*.pt
+*.tar.gz
+*.zip
+data/
+.DS_Store
